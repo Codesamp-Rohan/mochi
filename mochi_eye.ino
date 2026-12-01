@@ -16,7 +16,7 @@ const char* WIFI_SSID = "Your_hotspot_name";
 const char* WIFI_PASS = "Your_hotspot_password";
 
 // ---- Fallback: own hotspot if your phone's isn't found ----
-const char* AP_SSID = "Eye-Display";
+const char* AP_SSID = "Mochi";
 const char* AP_PASS = "12345678";
 
 // ---- Display pins ----
