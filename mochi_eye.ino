@@ -12,8 +12,8 @@
 #include <Fonts/FreeSans9pt7b.h>
 
 // ---- Your Pixel hotspot ----
-const char* WIFI_SSID = "Google_Pixel10";
-const char* WIFI_PASS = "1234567890";
+const char* WIFI_SSID = "Your_hotspot_name";
+const char* WIFI_PASS = "Your_hotspot_password";
 
 // ---- Fallback: own hotspot if your phone's isn't found ----
 const char* AP_SSID = "Eye-Display";
